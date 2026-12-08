@@ -5,140 +5,62 @@
 }
 
 body {
-    background-color: #ffffff;
-    font-family: "Times New Roman", Times, serif;
-    color: #000000;
+    background-color: #16232e; /* Dark navy background */
+    padding: 20px 10px;
 }
 
-.main-container {
-    width: 90%;
-    max-width: 1150px;
-    margin: 0 auto;
-    padding-top: 10px;
+/* Header */
+.header {
+    margin-bottom: 25px;
+    padding-left: 5px;
 }
 
-.image-section {
-    width: 45%;
-    float: left;
-    text-align: center;
-}
-
-.image-section img {
-    width: 100%;
-    max-width: 460px;
-    height: auto;
-    display: block;
-    margin: 0 auto;
-}
-
-.form-section {
-    width: 55%;
-    float: left;
-    padding: 20px 10px 30px 20px;
-}
-
-.form-section h1 {
-    text-align: center;
-    font-size: 32px;
-    font-weight: bold;
+.header h1 {
+    color: #b58d3d; /* Gold heading color */
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 36px;
     margin-bottom: 15px;
 }
 
-.red-line {
-    border: none;
-    height: 2px;
-    background-color: #ff1a1a;
-    margin-bottom: 25px;
+.header p {
+    color: #cccccc;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 20px;
 }
 
-.form-table {
+.container {
     width: 100%;
-    border-collapse: collapse;
+    background-color: #3b5984;
 }
 
-.form-table td {
-    padding-bottom: 18px;
-    vertical-align: middle;
+.card {
+    width: 50%;
+    float: left;
 }
 
-.form-table td.top-align {
-    vertical-align: top;
-    padding-top: 3px;
+.text-box {
+    width: 50%;
+    float: left;
+    padding: 18px 10px;
+    color: #0b1118;
+    font-family: "Comic Sans MS", "Courier New", cursive, monospace;
+    font-size: 13px;
+    font-weight: bold;
+    font-style: italic;
+    line-height: 1.5;
 }
 
-.label-col {
-    width: 24%;
-    font-size: 16px;
-    line-height: 1.2;
+.img-box {
+    width: 50%;
+    float: left;
+    padding: 4px;
 }
 
-.input-col {
-    width: 76%;
-    font-size: 16px;
-}
-
-input[type="text"],
-input[type="tel"],
-input[type="date"],
-input[type="time"],
-textarea {
-    border: 1px solid #8e8e8e;
-    border-radius: 2px;
-    padding: 4px 6px;
-    font-size: 14px;
-    color: #333;
-}
-
-input[type="date"],
-input[type="time"] {
-    padding: 3px 6px;
-}
-
-.half-input {
-    width: 47%;
-    margin-right: 12px;
-}
-
-.half-input:last-child {
-    margin-right: 0;
-}
-
-textarea {
-    width: 97%;
-    resize: both;
-}
-
-input[type="radio"] {
-    margin: 0 8px 0 3px;
-    accent-color: #0075ff;
-}
-
-.sub-label {
-    margin-bottom: 6px;
-}
-
-.checkbox-group label {
-    display: inline-block;
-    margin-bottom: 4px;
-    cursor: pointer;
-}
-
-.checkbox-group input[type="checkbox"] {
-    margin-right: 6px;
-    accent-color: #0075ff;
-}
-
-.send-btn {
-    padding: 3px 10px;
-    font-size: 14px;
-    background-color: #efefef;
-    border: 1px solid #767676;
-    border-radius: 2px;
-    cursor: pointer;
-}
-
-.send-btn:hover {
-    background-color: #e2e2e2;
+.img-box img {
+    width: 100%;
+    height: 175px;
+    object-fit: cover;
+    display: block;
 }
 
 .clear {

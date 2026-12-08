@@ -3,101 +3,115 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Doctor Appointment Form</title>
+    <title>Misr Travels</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div class="main-container">
-        <div class="image-section">
-            <img src="download.png" alt="Doctor">
+    <div class="header">
+        <h1>MISR TRAVELS</h1>
+        <p>this is our places for our clients this week we hope to be good for you</p>
+    </div>
+
+    <div class="container">
+        
+        <div class="card">
+            <div class="text-box">
+                <p>
+                    this is the first place<br>
+                    i hope to be good for you<br>
+                    we have a good options for this amazing places<br>
+                    it's at SHARM ELSHEKH<br>
+                    you can stay there at 5 stars hotel<br>
+                    with only 1000 LE
+                </p>
+            </div>
+            <div class="img-box">
+                <img src="misr_travels_6_images_4K/01_sharm_el_sheikh_resort_4K.jpg" alt="Sharm El Sheikh">
+            </div>
+            <div class="clear"></div>
         </div>
 
-        <div class="form-section">
-            <h1>Doctor Appointment Form</h1>
-            <hr class="red-line">
+        <div class="card">
+            <div class="text-box">
+                <p>
+                    this is forth place<br>
+                    it is in ancient cairo<br>
+                    we will take you for the visit this place<br>
+                    for 6 hours to see all builds
+                </p>
+            </div>
+            <div class="img-box">
+                <img src="misr_travels_6_images_4K/02_cairo_4K.jpg" alt="Ancient Cairo">
+            </div>
+            <div class="clear"></div>
+        </div>
 
-            <form action="#">
-                <table class="form-table">
-                    <tr>
-                        <td class="label-col"><label for="date">Appointment<br>Date</label></td>
-                        <td class="input-col">
-                            <input type="date" id="date" name="date">
-                        </td>
-                    </tr>
+        <div class="card">
+            <div class="text-box">
+                <p>
+                    this is second place<br>
+                    it is in giza<br>
+                    we will take you for the visit this place<br>
+                    for 6 hours to see all builds
+                </p>
+            </div>
+            <div class="img-box">
+                <img src="misr_travels_6_images_4K/03_luxor_ruins_4K.jpg" alt="Giza">
+            </div>
+            <div class="clear"></div>
+        </div>
 
-                    <tr>
-                        <td class="label-col"><label for="time">Appointment<br>Time</label></td>
-                        <td class="input-col">
-                            <input type="time" id="time" name="time">
-                        </td>
-                    </tr>
+        <div class="card">
+            <div class="text-box">
+                <p>
+                    this is third place<br>
+                    it is in luxor<br>
+                    we will take you for the visit this place<br>
+                    for 6 days to see all builds<br>
+                    and stay there in our 5 stars hotel<br>
+                    for only 1500LE
+                </p>
+            </div>
+            <div class="img-box">
+                <img src="misr_travels_6_images_4K/04_abu_simbel_temple_4K.jpg" alt="Luxor">
+            </div>
+            <div class="clear"></div>
+        </div>
 
-                    <tr>
-                        <td class="label-col"><label for="fname">Name</label></td>
-                        <td class="input-col">
-                            <input type="text" id="fname" name="fname" placeholder="First" class="half-input">
-                            <input type="text" id="lname" name="lname" placeholder="Last" class="half-input">
-                        </td>
-                    </tr>
+        <div class="card">
+            <div class="text-box">
+                <p>
+                    this is an amazing place<br>
+                    it is in red sea<br>
+                    we will take you for the visit this place<br>
+                    for 6 hours<br>
+                    for only 500LE
+                </p>
+            </div>
+            <div class="img-box">
+                <img src="misr_travels_6_images_4K/05_nile_cruise_4K.jpg" alt="Red Sea Cruise">
+            </div>
+            <div class="clear"></div>
+        </div>
 
-                    <tr>
-                        <td class="label-col"><label>Gender</label></td>
-                        <td class="input-col">
-                            <label for="male">Male</label>
-                            <input type="radio" id="male" name="gender" value="male">
-                            <label for="female">Female</label>
-                            <input type="radio" id="female" name="gender" value="female" checked>
-                        </td>
-                    </tr>
-
-                    <tr>
-                        <td class="label-col"><label for="phone">Phone</label></td>
-                        <td class="input-col">
-                            <input type="tel" id="phone" name="phone" placeholder="####" class="half-input">
-                        </td>
-                    </tr>
-
-                    <tr>
-                        <td class="label-col"><label for="city">Address</label></td>
-                        <td class="input-col">
-                            <input type="text" id="city" name="city" placeholder="city" class="half-input">
-                            <input type="text" id="state" name="state" placeholder="state" class="half-input">
-                        </td>
-                    </tr>
-
-                    <tr>
-                        <td class="label-col"><label for="query">Your Query</label></td>
-                        <td class="input-col">
-                            <textarea id="query" name="query" rows="4"></textarea>
-                        </td>
-                    </tr>
-
-                    <tr>
-                        <td class="label-col top-align"><label>Appointment<br>Type</label></td>
-                        <td class="input-col">
-                            <p class="sub-label">Select which appointment type(s) you require</p>
-                            <div class="checkbox-group">
-                                <label><input type="checkbox" name="type" value="cervix" checked> Cervix checkup</label><br>
-                                <label><input type="checkbox" name="type" value="heart" checked> Heart checkup</label><br>
-                                <label><input type="checkbox" name="type" value="eye"> Eye check-up</label><br>
-                                <label><input type="checkbox" name="type" value="hearing"> Hearing Test</label>
-                            </div>
-                        </td>
-                    </tr>
-
-                    <tr>
-                        <td class="label-col"></td>
-                        <td class="input-col">
-                            <button type="submit" class="send-btn">Send</button>
-                        </td>
-                    </tr>
-                </table>
-            </form>
+        <div class="card">
+            <div class="text-box">
+                <p>
+                    it is pyramids<br>
+                    it is in Giza<br>
+                    we will take you for the visit this place<br>
+                    for 6 hours<br>
+                    for only 500LE
+                </p>
+            </div>
+            <div class="img-box">
+                <img src="misr_travels_6_images_4K/06_giza_pyramids_4K.jpg" alt="Pyramids of Giza">
+            </div>
+            <div class="clear"></div>
         </div>
 
         <div class="clear"></div>
     </div>
-
 </body>
 </html>
