@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+    font-family: "Times New Roman", Times, serif;
+    color: #000000;
+}
+
+.main-container {
+    width: 90%;
+    max-width: 1150px;
+    margin: 0 auto;
+    padding-top: 10px;
+}
+
+.image-section {
+    width: 45%;
+    float: left;
+    text-align: center;
+}
+
+.image-section img {
+    width: 100%;
+    max-width: 460px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.form-section {
+    width: 55%;
+    float: left;
+    padding: 20px 10px 30px 20px;
+}
+
+.form-section h1 {
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.red-line {
+    border: none;
+    height: 2px;
+    background-color: #ff1a1a;
+    margin-bottom: 25px;
+}
+
+.form-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.form-table td {
+    padding-bottom: 18px;
+    vertical-align: middle;
+}
+
+.form-table td.top-align {
+    vertical-align: top;
+    padding-top: 3px;
+}
+
+.label-col {
+    width: 24%;
+    font-size: 16px;
+    line-height: 1.2;
+}
+
+.input-col {
+    width: 76%;
+    font-size: 16px;
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="date"],
+input[type="time"],
+textarea {
+    border: 1px solid #8e8e8e;
+    border-radius: 2px;
+    padding: 4px 6px;
+    font-size: 14px;
+    color: #333;
+}
+
+input[type="date"],
+input[type="time"] {
+    padding: 3px 6px;
+}
+
+.half-input {
+    width: 47%;
+    margin-right: 12px;
+}
+
+.half-input:last-child {
+    margin-right: 0;
+}
+
+textarea {
+    width: 97%;
+    resize: both;
+}
+
+input[type="radio"] {
+    margin: 0 8px 0 3px;
+    accent-color: #0075ff;
+}
+
+.sub-label {
+    margin-bottom: 6px;
+}
+
+.checkbox-group label {
+    display: inline-block;
+    margin-bottom: 4px;
+    cursor: pointer;
+}
+
+.checkbox-group input[type="checkbox"] {
+    margin-right: 6px;
+    accent-color: #0075ff;
+}
+
+.send-btn {
+    padding: 3px 10px;
+    font-size: 14px;
+    background-color: #efefef;
+    border: 1px solid #767676;
+    border-radius: 2px;
+    cursor: pointer;
+}
+
+.send-btn:hover {
+    background-color: #e2e2e2;
+}
+
+.clear {
+    clear: both;
+}
